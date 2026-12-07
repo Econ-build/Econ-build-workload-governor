@@ -49,7 +49,7 @@ Snapshots are taken in **two modes** for every story: `light` and `dark`. This d
 ### 1. Create a Chromatic project
 
 1. Go to [chromatic.com](https://www.chromatic.com/) and sign in with GitHub.
-2. Click **Add project** and select the `workload-governor` repository.
+2. Click **Add project** and select the `Econ-build-workload-governor` repository.
 3. Chromatic will display a **Project token** — copy it.
 
 ### 2. Add the token to GitHub Secrets

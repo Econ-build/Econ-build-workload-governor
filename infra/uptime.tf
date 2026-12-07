@@ -15,7 +15,7 @@
 variable "service_name" {
   description = "Short service identifier used as a prefix for all resource names"
   type        = string
-  default     = "workload-governor"
+  default     = "Econ-build-workload-governor"
 }
 
 variable "backend_fqdn" {

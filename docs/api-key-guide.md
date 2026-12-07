@@ -65,9 +65,9 @@ sources). Use `openssl rand` or an equivalent CSPRNG.
 export ADMIN_TOKEN="a3f1e8c2d9b047e61f5a3c2d8b9e0f1a2b3c4d5e6f7a8b9c0d1e2f3a4b5c6d7"
 
 # Example: inject via systemd service file
-# In /etc/systemd/system/workload-governor.service:
+# In /etc/systemd/system/Econ-build-workload-governor.service:
 # [Service]
-# EnvironmentFile=/run/secrets/workload-governor.env
+# EnvironmentFile=/run/secrets/Econ-build-workload-governor.env
 ```
 
 ### Step 4 — Verify the token works
@@ -111,13 +111,13 @@ git ls-files .env        # must return nothing
 ```bash
 # Store the token
 aws secretsmanager create-secret \
-  --name workload-governor/admin-token \
+  --name Econ-build-workload-governor/admin-token \
   --secret-string "$ADMIN_TOKEN" \
   --region us-east-1
 
 # Retrieve it in a deployment script
 ADMIN_TOKEN=$(aws secretsmanager get-secret-value \
-  --secret-id workload-governor/admin-token \
+  --secret-id Econ-build-workload-governor/admin-token \
   --query SecretString \
   --output text \
   --region us-east-1)
@@ -132,10 +132,10 @@ production.
 
 ```bash
 # Write the token
-vault kv put secret/workload-governor/admin-token value="$ADMIN_TOKEN"
+vault kv put Econ-build/Econ-build-workload-governor/admin-token value="$ADMIN_TOKEN"
 
 # Read it (e.g. from a deployment pipeline)
-ADMIN_TOKEN=$(vault kv get -field=value secret/workload-governor/admin-token)
+ADMIN_TOKEN=$(vault kv get -field=value Econ-build/Econ-build-workload-governor/admin-token)
 export ADMIN_TOKEN
 ```
 
@@ -220,7 +220,7 @@ using a brief overlap window.
    ```bash
    # AWS Secrets Manager — update in place
    aws secretsmanager update-secret \
-     --secret-id workload-governor/admin-token \
+     --secret-id Econ-build-workload-governor/admin-token \
      --secret-string "$NEW_TOKEN" \
      --region us-east-1
    ```
@@ -230,7 +230,7 @@ using a brief overlap window.
    ```bash
    # Example: rolling restart on ECS
    aws ecs update-service \
-     --cluster workload-governor \
+     --cluster Econ-build-workload-governor \
      --service backend \
      --force-new-deployment \
      --region us-east-1
@@ -297,7 +297,7 @@ exposed token:
 
 ```bash
 # Example: grep access logs for admin endpoint calls (adjust path for your setup)
-grep 'POST /api/admin' /var/log/workload-governor/access.log | tail -200
+grep 'POST /api/admin' /var/Econ-build/Econ-build-workload-governor/access.log | tail -200
 
 # Example: CloudTrail — query API Gateway or ALB access logs via Athena or S3
 ```

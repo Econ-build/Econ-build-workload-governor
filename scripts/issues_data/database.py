@@ -307,7 +307,7 @@ Migrations run directly via `node-pg-migrate`. If two pods run migrations at the
 ### 📁 Affected Files & Modules
 - `backend/scripts/migrate.js`: Migration runner script
 - `Dockerfile`: Container entrypoint command
-- `helm/workload-governor/templates/job-migration.yaml`: Dedicated migration job
+- `Econ-build/Econ-build-workload-governor/templates/job-migration.yaml`: Dedicated migration job
 
 ### ✅ Acceptance Criteria
 - [ ] Concurrent migration execution attempts are serialized safely by advisory lock.

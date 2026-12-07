@@ -17,7 +17,7 @@
             "test",
             "--no-run",
             "--verbose",
-            "--package=workload-governor@0.1.0"
+            "--package=Econ-build-workload-governor@0.1.0"
           ]
         }
       ]

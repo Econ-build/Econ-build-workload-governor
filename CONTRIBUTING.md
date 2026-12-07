@@ -34,11 +34,11 @@ smart contract, the Node.js backend, or the Next.js frontend.
 
 ```bash
 # 1. Fork the repository and clone your fork
-git clone https://github.com/<your-username>/workload-governor.git
-cd workload-governor
+git clone https://github.com/<your-username>/Econ-build-workload-governor.git
+cd Econ-build-workload-governor
 
 # 2. Add the upstream remote
-git remote add upstream https://github.com/FaveTeamz/workload-governor.git
+git remote add upstream https://github.com/FaveTeamz/Econ-build-workload-governor.git
 
 # 3. Install the Soroban toolchain
 rustup target add wasm32v1-none
@@ -236,8 +236,8 @@ diff links at the bottom of `CHANGELOG.md`:
 ### Added
 - ...
 
-[X.Y.Z]: https://github.com/FaveTeamz/workload-governor/compare/vPREV...vX.Y.Z
-[Unreleased]: https://github.com/FaveTeamz/workload-governor/compare/vX.Y.Z...HEAD
+[X.Y.Z]: https://github.com/Econ-build/Econ-build-workload-governor/compare/vPREV...vX.Y.Z
+[Unreleased]: https://github.com/Econ-build/Econ-build-workload-governor/compare/vX.Y.Z...HEAD
 ```
 
 ### 3. Bump the version in Cargo.toml
@@ -295,8 +295,8 @@ git push upstream vX.Y.Z
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/FaveTeamz/workload-governor.git
-cd workload-governor
+git clone https://github.com/FaveTeamz/Econ-build-workload-governor.git
+cd Econ-build-workload-governor
 
 # 2. Install Node.js dependencies
 npm ci

@@ -366,7 +366,7 @@ The two-step functions exist in `src/lib.rs`, but there is no unified CLI script
    - Phase 2: Call `proload_admin(current_admin, new_admin)`.
    - Phase 3: Call `accept_admin(new_admin)` from new key.
    - Phase 4: Verify on-chain admin address via `get_admin()`.
-   - Phase 5: Update AWS Secrets Manager secret `workload-governor/production`.
+   - Phase 5: Update AWS Secrets Manager secret `Econ-build-workload-governor/production`.
    - Phase 6: Gracefully restart backend pods and verify health.
 2. Provide executable script `scripts/rotate-admin-key.sh` automating Phase 1–4 with verification checks.
 

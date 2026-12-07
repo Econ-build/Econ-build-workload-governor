@@ -31,7 +31,7 @@ Rotation is **opt-in**: set the respective Lambda ARN variable in your `terrafor
 
    ```bash
    terraform apply \
-     -var='service_name=workload-governor' \
+     -var='service_name=Econ-build-workload-governor' \
      -var='db_rotation_lambda_arn=arn:aws:lambda:us-east-1:123456789012:function:SecretsManagerRDSRotation' \
      -var='api_key_rotation_lambda_arn=arn:aws:lambda:us-east-1:123456789012:function:WorkloadGovernorApiKeyRotation' \
      -var='devops_alerts_sns_arn=arn:aws:sns:us-east-1:123456789012:devops-alerts'
@@ -195,7 +195,7 @@ aws secretsmanager describe-secret \
   --query '{LastRotatedDate: LastRotatedDate, NextRotationDate: NextRotationDate}'
 
 # Confirm the application is using the new credentials
-curl -f https://api.workload-governor.example.com/api/health
+curl -f https://api.Econ-build-workload-governor.example.com/api/health
 ```
 
 ---

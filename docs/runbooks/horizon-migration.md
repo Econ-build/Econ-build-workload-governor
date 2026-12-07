@@ -84,13 +84,13 @@ Update the secret manager or environment parameters without altering running tas
 ```bash
 # AWS Secrets Manager / Parameter Store
 aws ssm put-parameter \
-  --name "/workload-governor/production/HORIZON_URL" \
+  --name "/Econ-build-workload-governor/production/HORIZON_URL" \
   --value "https://horizon.example-rpc.com" \
   --type "String" \
   --overwrite
 
 aws ssm put-parameter \
-  --name "/workload-governor/production/STELLAR_RPC_URL" \
+  --name "/Econ-build-workload-governor/production/STELLAR_RPC_URL" \
   --value "https://soroban-rpc.example-rpc.com" \
   --type "String" \
   --overwrite
@@ -117,13 +117,13 @@ aws ecs wait services-stable \
 #### For Kubernetes / Helm:
 ```bash
 # Update Helm release values
-helm upgrade --install workload-governor ./helm-charts/workload-governor \
+helm upgrade --install Econ-build-workload-governor ./Econ-build/Econ-build-workload-governor \
   --set env.HORIZON_URL="https://horizon.example-rpc.com" \
   --set env.STELLAR_RPC_URL="https://soroban-rpc.example-rpc.com" \
   --reuse-values
 
 # Watch rolling rollout status
-kubectl rollout status deployment/workload-governor-backend -n workload-governor
+kubectl rollout status deployment/workload-governor-backend -n Econ-build-workload-governor
 ```
 
 During rolling update:
@@ -172,7 +172,7 @@ If the new RPC provider exhibits unexpected latency (> 2s p95), unhandled rate l
 1. **Revert Configuration**:
    ```bash
    aws ssm put-parameter \
-     --name "/workload-governor/production/HORIZON_URL" \
+     --name "/Econ-build-workload-governor/production/HORIZON_URL" \
      --value "https://horizon.previous-rpc.com" \
      --type "String" \
      --overwrite

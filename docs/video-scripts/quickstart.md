@@ -69,8 +69,8 @@ Jump directly to the text steps: [Text Guide](#text-guide)
 **[TYPE in terminal:]**
 
 ```bash
-git clone https://github.com/FaveTeamz/workload-governor.git
-cd workload-governor
+git clone https://github.com/FaveTeamz/Econ-build-workload-governor.git
+cd Econ-build-workload-governor
 ```
 
 > "Clone the repository. If you're contributing, fork first and clone your fork."
@@ -302,8 +302,8 @@ commands without pausing the video.
 ### Step 1 — Clone and set up
 
 ```bash
-git clone https://github.com/FaveTeamz/workload-governor.git
-cd workload-governor
+git clone https://github.com/FaveTeamz/Econ-build-workload-governor.git
+cd Econ-build-workload-governor
 npm ci
 cp .env.example .env
 docker compose up -d postgres redis

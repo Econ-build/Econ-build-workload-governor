@@ -302,7 +302,7 @@ No standardized Grafana dashboard JSON exists in version control. Teams set up p
 ### 📁 Affected Files & Modules
 - `monitoring/dashboards/workload-governor-overview.json`: Dashboard definition
 - `docs/dashboards/README.md`: Setup guide
-- `helm/workload-governor/templates/configmap-dashboard.yaml`: Automated Helm provisioning
+- `Econ-build/Econ-build-workload-governor/templates/configmap-dashboard.yaml`: Automated Helm provisioning
 
 ### ✅ Acceptance Criteria
 - [ ] Complete Grafana dashboard JSON model committed to repository.

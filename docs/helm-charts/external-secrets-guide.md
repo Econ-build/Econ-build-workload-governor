@@ -29,11 +29,11 @@ externalSecrets:
   secrets:
     - secretKey: DATABASE_URL
       remoteRef:
-        key: "secret/data/workload-governor/database"
+        key: "secret/Econ-build/Econ-build-workload-governor/database"
         property: "url"
     - secretKey: STELLAR_RPC_URL
       remoteRef:
-        key: "secret/data/workload-governor/stellar"
+        key: "secret/Econ-build/Econ-build-workload-governor/stellar"
         property: "rpc_url"
 ```
 
@@ -54,7 +54,7 @@ spec:
       auth:
         kubernetes:
           mountPath: "kubernetes"
-          role: "workload-governor"
+          role: "Econ-build-workload-governor"
 ```
 
 ### 2. AWS Secrets Manager

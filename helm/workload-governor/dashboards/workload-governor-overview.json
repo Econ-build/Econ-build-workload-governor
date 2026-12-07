@@ -290,7 +290,7 @@
   "schemaVersion": 38,
   "style": "dark",
   "tags": [
-    "workload-governor",
+    "Econ-build-workload-governor",
     "observability",
     "prometheus",
     "soroban"

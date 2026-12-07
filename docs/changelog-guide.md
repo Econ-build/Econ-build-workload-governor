@@ -143,7 +143,7 @@ When a single PR spans multiple components (e.g. a new contract function + a new
 3. Leave `[Unreleased]` empty (but keep the heading).
 4. Add a comparison link at the bottom of the file:
    ```markdown
-   [0.2.0]: https://github.com/FaveTeamz/workload-governor/compare/v0.1.0...v0.2.0
+   [0.2.0]: https://github.com/Econ-build/Econ-build-workload-governor/compare/v0.1.0...v0.2.0
    ```
 5. Tag the commit: `git tag -a v0.2.0 -m "Release v0.2.0"`.
 

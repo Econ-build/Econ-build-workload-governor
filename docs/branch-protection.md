@@ -55,7 +55,7 @@ All must pass on every PR before merge is permitted.
 gh api \
   --method PUT \
   -H "Accept: application/vnd.github+json" \
-  /repos/FaveTeamz/workload-governor/branches/main/protection \
+  /repos/Econ-build/Econ-build-workload-governor/branches/main/protection \
   --input - <<'EOF'
 {
   "required_status_checks": {

@@ -82,7 +82,7 @@ Get paginated cancellation audit records.
   "message": "Failed to fetch cancellation audit records"
 }
 curl -X GET \
-  "https://api.workload-governor.com/api/audit/cancellations?org_id=org-123&page=1&page_size=50" \
+  "https://api.Econ-build-workload-governor.com/api/audit/cancellations?org_id=org-123&page=1&page_size=50" \
   -H "Authorization: Bearer YOUR_TOKEN"
 # Run audit tests
 npm test -- audit.test.ts

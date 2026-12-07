@@ -286,7 +286,7 @@ The `on: push` trigger lacks branch restriction or has ambiguous branch matching
        branches:
          - main
    ```
-2. Add explicit condition check in job definition: `if: github.repository == 'FaveTeamz/workload-governor' && github.ref == 'refs/heads/main'`.
+2. Add explicit condition check in job definition: `if: github.repository == 'Econ-build/Econ-build-workload-governor' && github.ref == 'refs/heads/main'`.
 3. Ensure dry-run mode is used for PR preview without creating remote git tags.
 
 ### 📁 Affected Files & Modules
@@ -346,7 +346,7 @@ The workflow builds the Docker image and pushes it immediately without running a
 - [ ] Clean scans permit normal image publishing.
 
 ### 🧪 Testing & Verification Plan
-- Run Trivy locally: `docker run aquasec/trivy image workload-governor:latest`.
+- Run Trivy locally: `docker run aquasec/trivy image Econ-build-workload-governor:latest`.
 - Verify clean result on current Alpine/Node base image.
 
 ### 🔒 Security, Reliability & Performance Considerations

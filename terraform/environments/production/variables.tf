@@ -5,7 +5,7 @@ variable "aws_region" {
 }
 
 variable "image_repository" {
-  description = "Container image repository (e.g. ghcr.io/FaveTeamz/workload-governor)"
+  description = "Container image repository (e.g. ghcr.io/Econ-build/Econ-build-workload-governor)"
   type        = string
 }
 

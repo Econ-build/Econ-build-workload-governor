@@ -2,43 +2,43 @@
 
 DEVOPS_ISSUES = [
     {
-        "title": "fix(helm): Rename vesting-backend chart to workload-governor and update metadata",
+        "title": "fix(helm): Rename vesting-backend chart to Econ-build-workload-governor and update metadata",
         "labels": ["bug", "devops"],
         "body": """### 🎯 Summary & Context
-In `helm/workload-governor/Chart.yaml`, the Helm chart definition still references legacy project identifiers (`name: vesting-backend`, `description: Helm chart for vesting-backend service`).
+In `Econ-build/Econ-build-workload-governor/Chart.yaml`, the Helm chart definition still references legacy project identifiers (`name: vesting-backend`, `description: Helm chart for vesting-backend service`).
 
-This causes naming mismatches during Kubernetes deployments, where Helm releases and service annotations appear as `vesting-backend` instead of `workload-governor`.
+This causes naming mismatches during Kubernetes deployments, where Helm releases and service annotations appear as `vesting-backend` instead of `Econ-build-workload-governor`.
 
 ### 🔍 Current Behavior & Root Cause
-In `helm/workload-governor/Chart.yaml`:
+In `Econ-build/Econ-build-workload-governor/Chart.yaml`:
 - `name: vesting-backend`
 - `description: Helm chart for Vesting backend service`
 Templates and labels in `templates/_helpers.tpl` inherit this name, causing Kubernetes pods and services to be labeled `app.kubernetes.io/name: vesting-backend`.
 
 ### 🛠️ Proposed Solution & Technical Specification
-1. In `helm/workload-governor/Chart.yaml`:
-   - Set `name: workload-governor`.
+1. In `Econ-build/Econ-build-workload-governor/Chart.yaml`:
+   - Set `name: Econ-build-workload-governor`.
    - Set `description: Helm chart for WorkloadGovernor - Stellar / Soroban workload cap service`.
    - Update `appVersion: "1.0.0"`.
-2. In `helm/workload-governor/templates/_helpers.tpl`:
-   - Update helper templates (`workload-governor.name`, `workload-governor.fullname`, `workload-governor.chart`).
+2. In `Econ-build/Econ-build-workload-governor/templates/_helpers.tpl`:
+   - Update helper templates (`Econ-build-workload-governor.name`, `Econ-build-workload-governor.fullname`, `Econ-build-workload-governor.chart`).
 3. Update `values.yaml` and docs in `docs/helm-charts/`.
 
 ### 📁 Affected Files & Modules
-- `helm/workload-governor/Chart.yaml`: Chart metadata
-- `helm/workload-governor/values.yaml`: Default values
-- `helm/workload-governor/templates/_helpers.tpl`: Helper functions
+- `Econ-build/Econ-build-workload-governor/Chart.yaml`: Chart metadata
+- `Econ-build/Econ-build-workload-governor/values.yaml`: Default values
+- `Econ-build/Econ-build-workload-governor/templates/_helpers.tpl`: Helper functions
 - `docs/helm-charts/README.md`: Documentation
 
 ### ✅ Acceptance Criteria
-- [ ] Helm chart name is `workload-governor`.
-- [ ] `helm lint helm/workload-governor` passes with 0 errors.
+- [ ] Helm chart name is `Econ-build-workload-governor`.
+- [ ] `helm lint Econ-build/Econ-build-workload-governor` passes with 0 errors.
 - [ ] Rendered Kubernetes manifests use correct resource names and labels.
 - [ ] Documentation updated to reflect chart name.
 
 ### 🧪 Testing & Verification Plan
-- Run `helm lint helm/workload-governor`.
-- Run `helm template test-release helm/workload-governor` and verify labels.
+- Run `helm lint Econ-build/Econ-build-workload-governor`.
+- Run `helm template test-release Econ-build/Econ-build-workload-governor` and verify labels.
 
 ### 🔒 Security, Reliability & Performance Considerations
 Avoids deployment confusion and aligns Kubernetes telemetry with repository identity."""
@@ -76,7 +76,7 @@ The final runtime stage copies built artifacts and specifies `CMD ["node", "dist
 
 ### ✅ Acceptance Criteria
 - [ ] Production container runs as unprivileged user (UID 1001 / nodejs).
-- [ ] `docker run workload-governor whoami` outputs `nodejs` (not `root`).
+- [ ] `docker run Econ-build-workload-governor whoami` outputs `nodejs` (not `root`).
 - [ ] Application starts, binds port 3000, and serves traffic normally.
 - [ ] Passes Trivy / Docker CIS benchmark checks.
 
@@ -117,7 +117,7 @@ A single-stage build executes `npm install` and compiles code, leaving dev depen
 - [ ] Container starts and passes all health check endpoints.
 
 ### 🧪 Testing & Verification Plan
-- Build image and inspect size: `docker images workload-governor`.
+- Build image and inspect size: `docker images Econ-build-workload-governor`.
 - Test running container and hitting `/health`.
 
 ### 🔒 Security, Reliability & Performance Considerations
@@ -179,11 +179,11 @@ During traffic surges (e.g. Wave launches or hackathon deadlines), the backend s
 Deploying a Kubernetes Horizontal Pod Autoscaler (HPA) automatically scales pod replicas dynamically from 2 to 10 based on CPU and memory utilization thresholds.
 
 ### 🔍 Current Behavior & Root Cause
-In `helm/workload-governor/values.yaml`:
+In `Econ-build/Econ-build-workload-governor/values.yaml`:
 `autoscaling.enabled: false`. If CPU reaches 100%, existing pods degrade and drop requests rather than spawning additional replicas.
 
 ### 🛠️ Proposed Solution & Technical Specification
-1. In `helm/workload-governor/templates/hpa.yaml`:
+1. In `Econ-build/Econ-build-workload-governor/templates/hpa.yaml`:
    - Enable `autoscaling/v2` HorizontalPodAutoscaler:
      - `minReplicas`: 2
      - `maxReplicas`: 10
@@ -196,8 +196,8 @@ In `helm/workload-governor/values.yaml`:
 2. Ensure container `resources.requests` and `resources.limits` are configured in `values.yaml` (required for HPA calculation).
 
 ### 📁 Affected Files & Modules
-- `helm/workload-governor/templates/hpa.yaml`: HPA manifest
-- `helm/workload-governor/values.yaml`: Autoscaling parameters
+- `Econ-build/Econ-build-workload-governor/templates/hpa.yaml`: HPA manifest
+- `Econ-build/Econ-build-workload-governor/values.yaml`: Autoscaling parameters
 - `docs/helm-charts/README.md`: Configuration docs
 
 ### ✅ Acceptance Criteria
@@ -370,11 +370,11 @@ Currently, sensitive credentials (database passwords, Stellar admin private keys
 Integrating an External Secrets Operator (ESO) pattern supporting AWS Secrets Manager and HashiCorp Vault allows secrets to be retrieved dynamically at runtime without committing secrets into git.
 
 ### 🔍 Current Behavior & Root Cause
-In `helm/workload-governor/templates/secrets.yaml`:
+In `Econ-build/Econ-build-workload-governor/templates/secrets.yaml`:
 Secrets are mapped from `values.secrets.databasePassword`. Operators must manually manage secret values during deployments or risk accidental git leaks.
 
 ### 🛠️ Proposed Solution & Technical Specification
-1. In `helm/workload-governor/templates/`:
+1. In `Econ-build/Econ-build-workload-governor/templates/`:
    - Add `externalsecret.yaml`:
      - Support `external-secrets.io/v1beta1` `ExternalSecret` resource.
      - Support `SecretStore` / `ClusterSecretStore` reference.
@@ -387,13 +387,13 @@ Secrets are mapped from `values.secrets.databasePassword`. Operators must manual
        secretStoreRef:
          name: aws-secretsmanager
          kind: ClusterSecretStore
-       remoteKey: workload-governor/production
+       remoteKey: Econ-build-workload-governor/production
      ```
 3. Maintain backward compatibility with standard Kubernetes secrets when `externalSecrets.enabled` is false.
 
 ### 📁 Affected Files & Modules
-- `helm/workload-governor/templates/externalsecret.yaml`: New ESO template
-- `helm/workload-governor/values.yaml`: Secret management config
+- `Econ-build/Econ-build-workload-governor/templates/externalsecret.yaml`: New ESO template
+- `Econ-build/Econ-build-workload-governor/values.yaml`: Secret management config
 - `docs/BRANCH-SECRETS.md`: Secrets management guide
 
 ### ✅ Acceptance Criteria

@@ -1,8 +1,8 @@
-# Workload Governor Admin Guide
+# Econ-build-workload-governor Admin Guide
 
 ## Overview
 
-The Workload Governor contract manages issue assignments and applications for contributors. This guide covers administration tasks including TTL (Time-To-Live) management, admin modes, and error handling.
+The Econ-build-workload-governor contract manages issue assignments and applications for contributors. This guide covers administration tasks including TTL (Time-To-Live) management, admin modes, and error handling.
 
 ## Network Protocol Upgrades
 

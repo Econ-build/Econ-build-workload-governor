@@ -17,7 +17,7 @@ arbitrary = { version = "1.3.2", features = ["derive"] }
 stellar-xdr = { version = "=22.1.0", features = ["curr", "base64", "std"] }
 
 # Pull in the contract with testutils enabled so we can use the test env
-workload-governor = { path = "..", features = ["testutils"] }
+Econ-build-workload-governor = { path = "..", features = ["testutils"] }
 soroban-sdk = { version = "22.0.0", features = ["testutils"] }
 
 # ── Dependency pins ───────────────────────────────────────────────────────────

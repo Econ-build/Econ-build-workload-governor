@@ -2,7 +2,7 @@
 # Do NOT commit terraform.tfvars — it is git-ignored.
 
 aws_region             = "us-east-1"
-image_repository       = "ghcr.io/FaveTeamz/workload-governor"
+image_repository       = "ghcr.io/Econ-build/Econ-build-workload-governor"
 image_tag              = "abc1234"    # replace with Git SHA or version tag
 acm_certificate_domain = "app.example.com"   # must be issued in ACM first
 cpu                    = "1024"

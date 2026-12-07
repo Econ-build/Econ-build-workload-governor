@@ -805,7 +805,7 @@ List open issues for an org.
 **Example: cURL**
 
 ```bash
-curl -X GET "https://api.workload-governor.org/orgs/stellar/issues?limit=20&cursor=MTAwMDE6NDI=" \
+curl -X GET "https://api.Econ-build-workload-governor.org/orgs/stellar/issues?limit=20&cursor=MTAwMDE6NDI=" \
   -H "Authorization: Bearer <TOKEN>" \
   -H "Accept: application/json"
 ```
@@ -813,7 +813,7 @@ curl -X GET "https://api.workload-governor.org/orgs/stellar/issues?limit=20&curs
 **Example: JavaScript / TypeScript (`fetch`)**
 
 ```typescript
-const response = await fetch("https://api.workload-governor.org/orgs/stellar/issues?limit=20", {
+const response = await fetch("https://api.Econ-build-workload-governor.org/orgs/stellar/issues?limit=20", {
   method: "GET",
   headers: {
     "Authorization": `Bearer ${token}`,
@@ -873,7 +873,7 @@ List pending applications for an org, aggregated from on-chain state via Soroban
 **Example: cURL**
 
 ```bash
-curl -X GET "https://api.workload-governor.org/orgs/stellar/applications?page=1&limit=20" \
+curl -X GET "https://api.Econ-build-workload-governor.org/orgs/stellar/applications?page=1&limit=20" \
   -H "Authorization: Bearer <TOKEN>" \
   -H "Accept: application/json"
 ```
@@ -881,7 +881,7 @@ curl -X GET "https://api.workload-governor.org/orgs/stellar/applications?page=1&
 **Example: JavaScript / TypeScript (`fetch`)**
 
 ```typescript
-const response = await fetch("https://api.workload-governor.org/orgs/stellar/applications?page=1&limit=20", {
+const response = await fetch("https://api.Econ-build-workload-governor.org/orgs/stellar/applications?page=1&limit=20", {
   method: "GET",
   headers: {
     "Authorization": `Bearer ${token}`,
@@ -965,7 +965,7 @@ List active assignments for an org.
 **Example: cURL**
 
 ```bash
-curl -X GET "https://api.workload-governor.org/orgs/stellar/assignments?limit=20" \
+curl -X GET "https://api.Econ-build-workload-governor.org/orgs/stellar/assignments?limit=20" \
   -H "Authorization: Bearer <TOKEN>" \
   -H "Accept: application/json"
 ```
@@ -973,7 +973,7 @@ curl -X GET "https://api.workload-governor.org/orgs/stellar/assignments?limit=20
 **Example: JavaScript / TypeScript (`fetch`)**
 
 ```typescript
-const response = await fetch("https://api.workload-governor.org/orgs/stellar/assignments?limit=20", {
+const response = await fetch("https://api.Econ-build-workload-governor.org/orgs/stellar/assignments?limit=20", {
   method: "GET",
   headers: {
     "Authorization": `Bearer ${token}`,
@@ -1277,7 +1277,7 @@ Validate a base64-encoded signed Stellar transaction envelope without submitting
 **Example: cURL**
 
 ```bash
-curl -X POST "https://api.workload-governor.org/api/verify-xdr" \
+curl -X POST "https://api.Econ-build-workload-governor.org/api/verify-xdr" \
   -H "Content-Type: application/json" \
   -H "Accept: application/json" \
   -d '{
@@ -1289,7 +1289,7 @@ curl -X POST "https://api.workload-governor.org/api/verify-xdr" \
 **Example: JavaScript / TypeScript (`fetch`)**
 
 ```typescript
-const response = await fetch("https://api.workload-governor.org/api/verify-xdr", {
+const response = await fetch("https://api.Econ-build-workload-governor.org/api/verify-xdr", {
   method: "POST",
   headers: {
     "Content-Type": "application/json",
@@ -1391,7 +1391,7 @@ Query a contributor's current application workload, completed tasks, active orga
 **Example: cURL**
 
 ```bash
-curl -X GET "https://api.workload-governor.org/api/contributors/GB7B5432ABCD1234EFGH5678IJKL9012MNOP3456QRST7890UVWX" \
+curl -X GET "https://api.Econ-build-workload-governor.org/api/contributors/GB7B5432ABCD1234EFGH5678IJKL9012MNOP3456QRST7890UVWX" \
   -H "Accept: application/json"
 ```
 
@@ -1399,7 +1399,7 @@ curl -X GET "https://api.workload-governor.org/api/contributors/GB7B5432ABCD1234
 
 ```typescript
 const address = "GB7B5432ABCD1234EFGH5678IJKL9012MNOP3456QRST7890UVWX";
-const response = await fetch(`https://api.workload-governor.org/api/contributors/${encodeURIComponent(address)}`, {
+const response = await fetch(`https://api.Econ-build-workload-governor.org/api/contributors/${encodeURIComponent(address)}`, {
   method: "GET",
   headers: {
     "Accept": "application/json",

@@ -1,6 +1,6 @@
 # WorkloadGovernor Deployment & Upgrade Guide
 
-This guide covers building, deploying, and upgrading the `workload-governor` smart contract on Stellar/Soroban networks.
+This guide covers building, deploying, and upgrading the `Econ-build-workload-governor` smart contract on Stellar/Soroban networks.
 
 ## Prerequisites
 

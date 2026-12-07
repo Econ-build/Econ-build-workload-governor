@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://github.com/FaveTeamz/workload-governor/blob/main/docs/schemas/contract-events.json",
+  "$id": "https://github.com/Econ-build/Econ-build-workload-governor/blob/main/docs/schemas/contract-events.json",
   "title": "WorkloadGovernor Contract Events",
   "description": "JSON Schema for all events emitted by the WorkloadGovernor Soroban smart contract. After decoding from XDR via scValToNative, each event matches one of these definitions.",
   "type": "object",

@@ -49,11 +49,11 @@ docker compose version # Docker Compose version 2.x.x
 Fork the repository on GitHub, then clone your fork:
 
 ```bash
-git clone https://github.com/<your-username>/workload-governor.git
-cd workload-governor
+git clone https://github.com/<your-username>/Econ-build-workload-governor.git
+cd Econ-build-workload-governor
 
 # Add the upstream remote so you can pull future changes
-git remote add upstream https://github.com/FaveTeamz/workload-governor.git
+git remote add upstream https://github.com/FaveTeamz/Econ-build-workload-governor.git
 ```
 
 Build the Soroban contract WASM:
@@ -325,7 +325,7 @@ CI runs the same check in the `docs-sync` job of [`.github/workflows/openapi-val
    ```bash
    git push -u origin docs/my-change
    ```
-4. Open a PR **from your fork to `FaveTeamz/workload-governor`** (the upstream, not your fork's `main`).
+4. Open a PR **from your fork to `Econ-build/Econ-build-workload-governor`** (the upstream, not your fork's `main`).
 5. In the PR description, reference every issue being closed:
    ```
    Closes #<issue-number>

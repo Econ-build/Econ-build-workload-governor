@@ -16,7 +16,7 @@ For guidelines on writing changelog entries see [docs/changelog-guide.md](docs/c
 - Synchronize Freighter disconnects across tabs and close pending transaction reviews. (#1267)
 - Enable sccache for contract compilation and trigger frontend CI for root shared configuration changes. (#1290, #1291)
 - Cancel obsolete pull-request workflow runs without cancelling runs on `main`, and validate source-change changelog entries. (#1297, #1298)
-- Rename Helm chart helpers and defaults to `workload-governor` for consistent Kubernetes resource names. (#1299)
+- Rename Helm chart helpers and defaults to `Econ-build-workload-governor` for consistent Kubernetes resource names. (#1299)
 - Display event history as labeled cards on narrow screens and allow copying full transaction hashes and addresses. (#1271)
 - Improve workload gauge text contrast and progress announcements. (#1269)
 
@@ -155,7 +155,7 @@ For guidelines on writing changelog entries see [docs/changelog-guide.md](docs/c
 - Add Docker Compose setup for local development.
 - Add AWS infrastructure (RDS, ECS, CloudWatch, Secrets Manager) Terraform definitions.
 
-[Unreleased]: https://github.com/FaveTeamz/workload-governor/compare/v0.3.0...HEAD
-[0.3.0]: https://github.com/FaveTeamz/workload-governor/compare/v0.2.0...v0.3.0
-[0.2.0]: https://github.com/FaveTeamz/workload-governor/compare/v0.1.0...v0.2.0
-[0.1.0]: https://github.com/FaveTeamz/workload-governor/releases/tag/v0.1.0
+[Unreleased]: https://github.com/Econ-build/Econ-build-workload-governor/compare/v0.3.0...HEAD
+[0.3.0]: https://github.com/Econ-build/Econ-build-workload-governor/compare/v0.2.0...v0.3.0
+[0.2.0]: https://github.com/Econ-build/Econ-build-workload-governor/compare/v0.1.0...v0.2.0
+[0.1.0]: https://github.com/Econ-build/Econ-build-workload-governor/releases/tag/v0.1.0

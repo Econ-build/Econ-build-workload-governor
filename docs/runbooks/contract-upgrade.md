@@ -54,7 +54,7 @@ Compare the calculated hash against the checksum file distributed with the GitHu
 
 ```bash
 # Download official release checksum
-curl -sSL "https://github.com/FaveTeamz/workload-governor/releases/download/${RELEASE_TAG}/workload_governor.wasm.sha256" -o expected.sha256
+curl -sSL "https://github.com/Econ-build/Econ-build-workload-governor/releases/download/${RELEASE_TAG}/workload_governor.wasm.sha256" -o expected.sha256
 
 # Verify match
 echo "$EXPECTED_HASH  $WASM_PATH" | sha256sum -c -

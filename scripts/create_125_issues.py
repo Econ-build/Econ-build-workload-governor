@@ -11,7 +11,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from issues_data import ALL_ISSUES as ISSUES
 
 TOKEN = os.environ.get("GITHUB_TOKEN")
-REPO = os.environ.get("GITHUB_REPOSITORY", "FaveTeamz/workload-governor")
+REPO = os.environ.get("GITHUB_REPOSITORY", "Econ-build/Econ-build-workload-governor")
 
 if not TOKEN:
     print("ERROR: GITHUB_TOKEN environment variable is missing!", file=sys.stderr)

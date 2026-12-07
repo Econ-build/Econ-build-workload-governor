@@ -256,12 +256,12 @@ NETWORK="mainnet" \
 
 1. **Stop Indexer Pollution**: If XDR decoding produces malformed records, scale `event-indexer` to `0` replicas immediately:
    ```bash
-   kubectl scale deployment/workload-governor-indexer --replicas=0 -n workload-governor
+   kubectl scale deployment/workload-governor-indexer --replicas=0 -n Econ-build-workload-governor
    ```
 2. **Rollback Backend Container Image** (use the rehearsed image compatible with the active protocol and current database schema):
    ```bash
-   helm rollback workload-governor -n workload-governor
-   kubectl rollout status deployment/workload-governor-backend -n workload-governor
+   helm rollback Econ-build-workload-governor -n Econ-build-workload-governor
+   kubectl rollout status deployment/workload-governor-backend -n Econ-build-workload-governor
    ```
 3. **Safe Event Replay After Fix**:
    - Reconcile malformed rows and reset the persisted and cached checkpoints to the last verified ledger before restarting. Use the backfill dry run to verify coverage and source older ledgers from a provider with sufficient retention.

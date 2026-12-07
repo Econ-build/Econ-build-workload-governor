@@ -3,7 +3,7 @@
 **Status:** Accepted  
 **Date:** 2026-10-20  
 **Deciders:** WorkloadGovernor Core Team  
-**Issue:** [#1337](https://github.com/FaveTeamz/workload-governor/issues/1337)
+**Issue:** [#1337](https://github.com/Econ-build/Econ-build-workload-governor/issues/1337)
 
 ---
 
@@ -119,4 +119,4 @@ Inspecting `result.rowCount === 1` guarantees that downstream triggers (WebSocke
 - [`src/eventIndexer.ts`](../../src/eventIndexer.ts)
 - [`docs/architecture.md`](../architecture.md#event-ingestion--deduplication-architecture)
 - [ADR-004: Use PostgreSQL Instead of SQLite for the Backend Database](ADR-004-postgresql-over-sqlite.md)
-- [Issue #1337](https://github.com/FaveTeamz/workload-governor/issues/1337)
+- [Issue #1337](https://github.com/Econ-build/Econ-build-workload-governor/issues/1337)

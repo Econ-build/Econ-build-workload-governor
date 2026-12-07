@@ -3,7 +3,7 @@
 **Status:** Accepted  
 **Date:** 2026-08-30  
 **Deciders:** Core team  
-**Issue:** [#791](https://github.com/FaveTeamz/workload-governor/issues/791)
+**Issue:** [#791](https://github.com/Econ-build/Econ-build-workload-governor/issues/791)
 
 ---
 

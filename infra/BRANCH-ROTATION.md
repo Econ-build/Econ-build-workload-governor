@@ -1,7 +1,7 @@
 # KMS Key Rotation — Documentation
 
 **Branch:** `infra/863-kms-key-rotation`
-**Issue:** [#863 [INFRA-001] Automated KMS key rotation in Terraform secrets module](https://github.com/FaveTeamz/workload-governor/issues/863)
+**Issue:** [#863 [INFRA-001] Automated KMS key rotation in Terraform secrets module](https://github.com/Econ-build/Econ-build-workload-governor/issues/863)
 
 ## Overview
 

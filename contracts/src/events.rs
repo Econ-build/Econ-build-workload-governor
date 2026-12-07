@@ -1,4 +1,4 @@
-//! Event definitions for the Workload Governor contract.
+//! Event definitions for the Econ-build-workload-governor contract.
 //!
 //! ## Standardised 3-element topic schema (#829 SC-004)
 //!

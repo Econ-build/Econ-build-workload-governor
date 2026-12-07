@@ -73,7 +73,7 @@ Check the GitHub Actions deploy history or GHCR:
 
 ```bash
 # List recent GHCR tags (requires gh CLI logged in)
-gh api /user/packages/container/workload-governor/versions \
+gh api /user/packages/Econ-build/Econ-build-workload-governor/versions \
   --jq '.[0:5] | .[] | {id, tags: .metadata.container.tags}'
 ```
 
@@ -87,7 +87,7 @@ logged as `sha-<git-short-sha>`.
    | Input | Value |
    |---|---|
    | cluster | `workload-governor-prod` (or your cluster name) |
-   | service | `workload-governor` (or your service name) |
+   | service | `Econ-build-workload-governor` (or your service name) |
    | image_sha | `sha-<previous-good-sha>` |
    | health_url | `https://<prod-domain>/health` |
 3. Click **Run workflow** — the `production` environment gate will request approval from a repo admin.
@@ -97,7 +97,7 @@ logged as `sha-<git-short-sha>`.
 
 ```bash
 export CLUSTER="workload-governor-prod"
-export SERVICE="workload-governor"
+export SERVICE="Econ-build-workload-governor"
 export IMAGE_SHA="sha-<previous-good-sha>"   # e.g. sha-abc1234
 export HEALTH_URL="https://<prod-domain>/health"
 
@@ -117,7 +117,7 @@ aws ecs describe-task-definition \
   --query "taskDefinition.containerDefinitions[0].image" --output text
 ```
 
-Expected output: `ghcr.io/<org>/workload-governor:sha-<previous-good-sha>`
+Expected output: `ghcr.io/<org>/Econ-build-workload-governor:sha-<previous-good-sha>`
 
 ```bash
 # Health check
@@ -179,7 +179,7 @@ aws rds wait db-instance-available --db-instance-identifier "$TARGET_DB"
      --query "DBInstances[0].Endpoint.Address" --output text)
 
    aws secretsmanager update-secret \
-     --secret-id workload-governor/prod/database-url \
+     --secret-id Econ-build-workload-governor/prod/database-url \
      --secret-string "postgresql://<user>:<pass>@${NEW_ENDPOINT}:5432/<db>"
    ```
 2. Force a new ECS deployment to pick up the updated secret:
@@ -217,7 +217,7 @@ Run this procedure after every significant deploy to validate the rollback path.
 ```bash
 # Tag current good image as "broken" with a dummy bad tag
 STAGING_CLUSTER="workload-governor-staging"
-STAGING_SERVICE="workload-governor"
+STAGING_SERVICE="Econ-build-workload-governor"
 GOOD_SHA=$(aws ecs describe-task-definition \
   --task-definition "$(aws ecs describe-services \
     --cluster "$STAGING_CLUSTER" --services "$STAGING_SERVICE" \

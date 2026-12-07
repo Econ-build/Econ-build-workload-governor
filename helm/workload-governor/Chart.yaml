@@ -1,16 +1,16 @@
 apiVersion: v2
-name: workload-governor
+name: Econ-build-workload-governor
 description: Helm chart for WorkloadGovernor - Stellar / Soroban workload cap service
 type: application
 version: 0.1.0
 appVersion: "1.0.0"
 keywords:
-  - workload-governor
+  - Econ-build-workload-governor
   - stellar
   - soroban
-home: https://github.com/FaveTeamz/workload-governor
+home: https://github.com/Econ-build/Econ-build-workload-governor
 sources:
-  - https://github.com/FaveTeamz/workload-governor
+  - https://github.com/Econ-build/Econ-build-workload-governor
 maintainers:
   - name: FaveTeamz
     url: https://github.com/FaveTeamz

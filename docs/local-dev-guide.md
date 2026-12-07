@@ -83,8 +83,8 @@ docker compose version
 ## 1. Clone and prepare
 
 ```bash
-git clone https://github.com/FaveTeamz/workload-governor.git
-cd workload-governor
+git clone https://github.com/FaveTeamz/Econ-build-workload-governor.git
+cd Econ-build-workload-governor
 ```
 
 ---

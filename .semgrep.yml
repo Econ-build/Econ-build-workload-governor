@@ -92,7 +92,7 @@ rules:
   # References:
   #   https://knexjs.org/guide/raw.html#raw-parameter-binding
   #   CWE-89: Improper Neutralisation of Special Elements in SQL Commands
-  - id: workload-governor.knex-no-raw-interpolation
+  - id: Econ-build-workload-governor.knex-no-raw-interpolation
     pattern-either:
       - pattern: $OBJ.raw(`$A${$X}$B`)
       - pattern: $OBJ.raw(`$A${$X}`)
@@ -139,7 +139,7 @@ rules:
   # References:
   #   CWE-400: Uncontrolled Resource Consumption
   #   Stellar XDR: https://developers.stellar.org/docs/encyclopedia/xdr
-  - id: workload-governor.stellar-xdr-size-check
+  - id: Econ-build-workload-governor.stellar-xdr-size-check
     patterns:
       - pattern: $OBJ.fromXDR($DATA, "base64")
       - pattern-not-inside: |

@@ -1,5 +1,5 @@
-# Gitleaks configuration for workload-governor
-title = "workload-governor gitleaks config"
+# Gitleaks configuration for Econ-build-workload-governor
+title = "Econ-build-workload-governor gitleaks config"
 
 [extend]
 useDefault = true

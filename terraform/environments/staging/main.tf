@@ -51,7 +51,7 @@ provider "aws" {
 
 locals {
   environment = "staging"
-  project     = "workload-governor"
+  project     = "Econ-build-workload-governor"
   name        = "${local.project}-${local.environment}"
 }
 

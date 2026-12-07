@@ -2,7 +2,7 @@
 
 ## Overview
 
-In the Workload Governor contract, pending applications use temporary storage entries to enforce workload fairness caps. To prevent pending applications from expiring unexpectedly while under review, contributors or community members can invoke `extend_application_ttl(contributor, org_id, issue_id)`.
+In the Econ-build-workload-governor contract, pending applications use temporary storage entries to enforce workload fairness caps. To prevent pending applications from expiring unexpectedly while under review, contributors or community members can invoke `extend_application_ttl(contributor, org_id, issue_id)`.
 
 This feature provides UI components that display an accurate TTL countdown per application card and enable an "Extend TTL" button when an application approaches expiry.
 

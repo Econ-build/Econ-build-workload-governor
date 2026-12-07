@@ -3,7 +3,7 @@
 **Status:** Accepted  
 **Date:** 2024-01-20  
 **Deciders:** Core team + AlignmentDrips Wave governance  
-**Issue:** [#606](https://github.com/FaveTeamz/workload-governor/issues/606)
+**Issue:** [#606](https://github.com/Econ-build/Econ-build-workload-governor/issues/606)
 
 ---
 

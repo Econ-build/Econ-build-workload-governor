@@ -15,7 +15,7 @@ terraform {
   # Run terraform/bootstrap.sh ONCE before the first `terraform init`.
   backend "s3" {
     bucket         = "workload-governor-tfstate"
-    key            = "workload-governor/terraform.tfstate"
+    key            = "Econ-build-workload-governor/terraform.tfstate"
     region         = "us-east-1"
     dynamodb_table = "workload-governor-terraform-locks"
     encrypt        = true
@@ -35,7 +35,7 @@ provider "aws" {
   # See docs/cost-management.md for the manual activation step.
   default_tags {
     tags = {
-      Project     = "workload-governor"
+      Project     = "Econ-build-workload-governor"
       Environment = terraform.workspace
       Team        = "platform"
       ManagedBy   = "terraform"

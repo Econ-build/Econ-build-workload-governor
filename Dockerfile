@@ -1,5 +1,5 @@
 # syntax=docker/dockerfile:1
-# Image: ghcr.io/FaveTeamz/workload-governor:{sha} | :latest
+# Image: ghcr.io/Econ-build/Econ-build-workload-governor:{sha} | :latest
 
 # ── Build arguments ──────────────────────────────────────────────────────────
 ARG NODE_ENV=production

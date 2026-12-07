@@ -10,7 +10,7 @@ All AWS resources managed by Terraform carry the following tags, applied globall
 
 | Tag | Value | Purpose |
 |---|---|---|
-| `Project` | `workload-governor` | Filters all project resources in Cost Explorer |
+| `Project` | `Econ-build-workload-governor` | Filters all project resources in Cost Explorer |
 | `Environment` | `staging` / `production` (Terraform workspace) | Per-environment cost breakdowns |
 | `Team` | `platform` | Team ownership for chargebacks |
 | `ManagedBy` | `terraform` | Distinguishes IaC-managed resources from manually created ones |
@@ -54,7 +54,7 @@ A monthly cost budget is provisioned via `terraform/cost.tf`.
 | Type | `COST` |
 | Period | `MONTHLY` |
 | Threshold | `$200 USD` (configurable via `monthly_budget_threshold` variable) |
-| Scope | Resources tagged `Project=workload-governor` |
+| Scope | Resources tagged `Project=Econ-build-workload-governor` |
 
 ### Alerts
 
@@ -97,7 +97,7 @@ AWS Chatbot handles Slack integration and is configured outside Terraform:
 
 ## Cost Explorer Saved Report
 
-A saved Cost Explorer report filtered by `Project=workload-governor` provides a persistent view of project costs.
+A saved Cost Explorer report filtered by `Project=Econ-build-workload-governor` provides a persistent view of project costs.
 
 > **This step cannot be automated via Terraform** — the AWS Cost Explorer API does not support saved reports.
 
@@ -107,7 +107,7 @@ A saved Cost Explorer report filtered by `Project=workload-governor` provides a 
 2. Set the following filters:
    - **Date range**: Last 3 months (or custom)
    - **Group by**: `Service`
-   - **Filters** → **Tags** → `Project` = `workload-governor`
+   - **Filters** → **Tags** → `Project` = `Econ-build-workload-governor`
 3. Click **Save to report library**.
 4. Name the report `workload-governor-by-service` and save.
 

@@ -218,7 +218,7 @@ in parallel with the contract-level steps above.
   ```bash
   aws ecs update-service \
     --cluster workload-governor-prod \
-    --service workload-governor \
+    --service Econ-build-workload-governor \
     --desired-count 0 \
     --region us-east-1
   ```
@@ -261,17 +261,17 @@ in parallel with the contract-level steps above.
   ```bash
   # Retrieve current secret, update host, write back
   CURRENT=$(aws secretsmanager get-secret-value \
-    --secret-id workload-governor/prod/database-url \
+    --secret-id Econ-build-workload-governor/prod/database-url \
     --query SecretString --output text --region us-east-1)
   # Edit $CURRENT to replace the hostname with $NEW_ENDPOINT, then:
   aws secretsmanager put-secret-value \
-    --secret-id workload-governor/prod/database-url \
+    --secret-id Econ-build-workload-governor/prod/database-url \
     --secret-string "$UPDATED_URL" \
     --region us-east-1
 
   aws ecs update-service \
     --cluster workload-governor-prod \
-    --service workload-governor \
+    --service Econ-build-workload-governor \
     --desired-count 2 \
     --force-new-deployment \
     --region us-east-1

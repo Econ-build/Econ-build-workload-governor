@@ -241,7 +241,7 @@ the admin secret and revoke access to the old value.
 
 ```bash
 export AWS_REGION=us-east-1          # adjust to your deployment region
-export SERVICE_NAME=workload-governor
+export SERVICE_NAME=Econ-build-workload-governor
 
 # Write new secret value (the stellar CLI-format secret key)
 NEW_ADMIN_SECRET_VALUE=$(stellar keys export "$NEW_ADMIN_KEY" --network "$NETWORK")

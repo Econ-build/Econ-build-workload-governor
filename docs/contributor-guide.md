@@ -100,11 +100,11 @@ cargo install cargo-fuzz --locked
 
 ```bash
 # 1. Fork the repository on GitHub, then clone your fork
-git clone https://github.com/<your-username>/workload-governor.git
-cd workload-governor
+git clone https://github.com/<your-username>/Econ-build-workload-governor.git
+cd Econ-build-workload-governor
 
 # 2. Add upstream remote so you can sync with the main repo
-git remote add upstream https://github.com/FaveTeamz/workload-governor.git
+git remote add upstream https://github.com/FaveTeamz/Econ-build-workload-governor.git
 
 # 3. Install Node.js dependencies (backend + frontend)
 npm ci

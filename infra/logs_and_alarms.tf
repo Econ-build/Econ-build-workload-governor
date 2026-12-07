@@ -265,7 +265,7 @@ resource "aws_cloudwatch_log_metric_filter" "http_plaintext" {
 # the load balancer; a non-zero count means the redirect rule is broken.
 resource "aws_cloudwatch_metric_alarm" "http_plaintext_alarm" {
   alarm_name          = "${var.service_name}-http-plaintext-bypass"
-  alarm_description   = "Plain HTTP request reached the backend container — ALB HTTPS redirect may be misconfigured. Runbook: https://github.com/FaveTeamz/workload-governor/blob/main/docs/security.md#https-enforcement"
+  alarm_description   = "Plain HTTP request reached the backend container — ALB HTTPS redirect may be misconfigured. Runbook: https://github.com/Econ-build/Econ-build-workload-governor/blob/main/docs/security.md#https-enforcement"
   comparison_operator = "GreaterThanOrEqualToThreshold"
   evaluation_periods  = 1
   metric_name         = "HttpPlaintextCount"

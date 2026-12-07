@@ -53,7 +53,7 @@ Database problem after a deploy?
       Manager — do not echo it):
   ```bash
   export DATABASE_URL=$(aws secretsmanager get-secret-value \
-    --secret-id workload-governor/prod/database-url \
+    --secret-id Econ-build-workload-governor/prod/database-url \
     --query SecretString \
     --output text \
     --region us-east-1)
@@ -91,7 +91,7 @@ The `name` column contains the migration file name without the `.js` extension
 ```bash
 # CloudWatch Logs — last 50 error lines for the ECS service
 aws logs filter-log-events \
-  --log-group-name "/ecs/workload-governor" \
+  --log-group-name "/Econ-build/Econ-build-workload-governor" \
   --filter-pattern "ERROR" \
   --start-time "$(date -u -d '30 minutes ago' +%s%3N)" \
   --query "events[*].message" \
@@ -137,7 +137,7 @@ while the down migration is running.
 
 ```bash
 CLUSTER="workload-governor-prod"
-SERVICE="workload-governor"
+SERVICE="Econ-build-workload-governor"
 
 # Scale the service to 0 tasks
 aws ecs update-service \
@@ -319,7 +319,7 @@ version that is compatible with it.
 
 ```bash
 # List recent GHCR image tags (requires gh CLI)
-gh api /user/packages/container/workload-governor/versions \
+gh api /user/packages/Econ-build/Econ-build-workload-governor/versions \
   --jq '.[0:5] | .[] | {id, tags: .metadata.container.tags}'
 ```
 
@@ -330,7 +330,7 @@ before the bad migration was introduced.
 
 ```bash
 export CLUSTER="workload-governor-prod"
-export SERVICE="workload-governor"
+export SERVICE="Econ-build-workload-governor"
 export IMAGE_SHA="sha-<previous-good-sha>"   # e.g. sha-abc1234
 
 bash scripts/rollback.sh "$CLUSTER" "$SERVICE" "$IMAGE_SHA"
@@ -346,7 +346,7 @@ If the rollback script is unavailable:
 ```bash
 # Find the previous task definition revision
 aws ecs list-task-definitions \
-  --family-prefix workload-governor \
+  --family-prefix Econ-build-workload-governor \
   --sort DESC \
   --region us-east-1 \
   --query "taskDefinitionArns[0:5]"
@@ -355,7 +355,7 @@ aws ecs list-task-definitions \
 aws ecs update-service \
   --cluster "$CLUSTER" \
   --service "$SERVICE" \
-  --task-definition "workload-governor:<PREVIOUS_REVISION>" \
+  --task-definition "Econ-build-workload-governor:<PREVIOUS_REVISION>" \
   --desired-count 2 \
   --region us-east-1
 
@@ -399,7 +399,7 @@ Check for errors in CloudWatch:
 
 ```bash
 aws logs filter-log-events \
-  --log-group-name "/ecs/workload-governor" \
+  --log-group-name "/Econ-build/Econ-build-workload-governor" \
   --filter-pattern "ERROR" \
   --start-time "$(date -u -d '5 minutes ago' +%s%3N)" \
   --query "events[*].message" \
@@ -463,9 +463,9 @@ incident post-mortem has not been completed.
 | Migrations state table | `pgmigrations` (in PostgreSQL) |
 | RDS snapshot script | `infra/rds-snapshot.sh` |
 | ECS rollback script | `scripts/rollback.sh` |
-| DB connection secret | `workload-governor/prod/database-url` (Secrets Manager) |
+| DB connection secret | `Econ-build-workload-governor/prod/database-url` (Secrets Manager) |
 | ECS cluster | `workload-governor-prod` |
-| ECS service | `workload-governor` |
+| ECS service | `Econ-build-workload-governor` |
 | Snapshot restore runbook | [docs/rollback-runbook.md §3](../rollback-runbook.md#3-database-rollback-procedure) |
 | Deployment runbook | [docs/deployment-runbook.md](../deployment-runbook.md) |
 | Incident response (RPO/RTO, severity matrix, PITR checklist) | [docs/runbooks/incident-response.md](./incident-response.md) |

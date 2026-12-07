@@ -7,7 +7,7 @@
 # Manual steps required after applying this file:
 #   1. Subscribe an email address to the SNS topic (see docs/cost-management.md)
 #   2. Activate cost allocation tags in the AWS Billing console
-#   3. Create a Cost Explorer saved report filtered by Project=workload-governor
+#   3. Create a Cost Explorer saved report filtered by Project=Econ-build-workload-governor
 #      (see docs/cost-management.md — this step cannot be automated via Terraform)
 
 # ── SNS topic for budget alerts ───────────────────────────────────────────────
@@ -60,7 +60,7 @@ resource "aws_budgets_budget" "monthly" {
   # to be activated first (see docs/cost-management.md).
   cost_filter {
     name   = "TagKeyValue"
-    values = ["user:Project$workload-governor"]
+    values = ["user:Project$Econ-build-workload-governor"]
   }
 
   # Alert 1: 80% of monthly threshold (forecasted spend — warns before overage)

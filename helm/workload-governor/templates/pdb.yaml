@@ -2,9 +2,9 @@
 apiVersion: policy/v1
 kind: PodDisruptionBudget
 metadata:
-  name: {{ include "workload-governor.fullname" . }}
+  name: {{ include "Econ-build-workload-governor.fullname" . }}
   labels:
-    {{- include "workload-governor.labels" . | nindent 4 }}
+    {{- include "Econ-build-workload-governor.labels" . | nindent 4 }}
 spec:
   {{- if .Values.podDisruptionBudget.minAvailable }}
   minAvailable: {{ .Values.podDisruptionBudget.minAvailable }}
@@ -13,5 +13,5 @@ spec:
   {{- end }}
   selector:
     matchLabels:
-      {{- include "workload-governor.selectorLabels" . | nindent 6 }}
+      {{- include "Econ-build-workload-governor.selectorLabels" . | nindent 6 }}
 {{- end }}

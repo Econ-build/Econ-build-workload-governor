@@ -2,7 +2,7 @@
 
 ## Overview
 
-Maintainers are authorized to manage issue assignments and completions for specific organizations within the Workload Governor contract. Only the contract admin can register maintainers via the `register_maintainer(admin, maintainer, org_id)` function.
+Maintainers are authorized to manage issue assignments and completions for specific organizations within the Econ-build-workload-governor contract. Only the contract admin can register maintainers via the `register_maintainer(admin, maintainer, org_id)` function.
 
 This module adds a dedicated Admin Organization Management Page to allow contract administrators to register maintainers and view maintainer registries across all organizations.
 

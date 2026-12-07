@@ -18,7 +18,7 @@
     },
     "genre": "FnValue",
     "name": "src/lib.rs:55:9: replace WorkloadGovernor::initialize with ()",
-    "package": "workload-governor",
+    "package": "Econ-build-workload-governor",
     "replacement": "()",
     "span": {
       "end": {
@@ -50,7 +50,7 @@
     },
     "genre": "FnValue",
     "name": "src/lib.rs:83:9: replace WorkloadGovernor::register_maintainer with ()",
-    "package": "workload-governor",
+    "package": "Econ-build-workload-governor",
     "replacement": "()",
     "span": {
       "end": {
@@ -82,7 +82,7 @@
     },
     "genre": "FnValue",
     "name": "src/lib.rs:109:9: replace WorkloadGovernor::upgrade with ()",
-    "package": "workload-governor",
+    "package": "Econ-build-workload-governor",
     "replacement": "()",
     "span": {
       "end": {
@@ -114,7 +114,7 @@
     },
     "genre": "FnValue",
     "name": "src/lib.rs:153:9: replace WorkloadGovernor::apply_for_issue with ()",
-    "package": "workload-governor",
+    "package": "Econ-build-workload-governor",
     "replacement": "()",
     "span": {
       "end": {
@@ -146,7 +146,7 @@
     },
     "genre": "BinaryOperator",
     "name": "src/lib.rs:156:18: replace >= with < in WorkloadGovernor::apply_for_issue",
-    "package": "workload-governor",
+    "package": "Econ-build-workload-governor",
     "replacement": "<",
     "span": {
       "end": {
@@ -178,7 +178,7 @@
     },
     "genre": "BinaryOperator",
     "name": "src/lib.rs:162:65: replace + with - in WorkloadGovernor::apply_for_issue",
-    "package": "workload-governor",
+    "package": "Econ-build-workload-governor",
     "replacement": "-",
     "span": {
       "end": {
@@ -210,7 +210,7 @@
     },
     "genre": "BinaryOperator",
     "name": "src/lib.rs:162:65: replace + with * in WorkloadGovernor::apply_for_issue",
-    "package": "workload-governor",
+    "package": "Econ-build-workload-governor",
     "replacement": "*",
     "span": {
       "end": {
@@ -242,7 +242,7 @@
     },
     "genre": "FnValue",
     "name": "src/lib.rs:201:9: replace WorkloadGovernor::withdraw_application with ()",
-    "package": "workload-governor",
+    "package": "Econ-build-workload-governor",
     "replacement": "()",
     "span": {
       "end": {
@@ -274,7 +274,7 @@
     },
     "genre": "UnaryOperator",
     "name": "src/lib.rs:203:12: delete ! in WorkloadGovernor::withdraw_application",
-    "package": "workload-governor",
+    "package": "Econ-build-workload-governor",
     "replacement": "",
     "span": {
       "end": {
@@ -306,7 +306,7 @@
     },
     "genre": "BinaryOperator",
     "name": "src/lib.rs:209:22: replace == with != in WorkloadGovernor::withdraw_application",
-    "package": "workload-governor",
+    "package": "Econ-build-workload-governor",
     "replacement": "!=",
     "span": {
       "end": {
@@ -338,7 +338,7 @@
     },
     "genre": "FnValue",
     "name": "src/lib.rs:264:9: replace WorkloadGovernor::assign_issue with ()",
-    "package": "workload-governor",
+    "package": "Econ-build-workload-governor",
     "replacement": "()",
     "span": {
       "end": {
@@ -370,7 +370,7 @@
     },
     "genre": "UnaryOperator",
     "name": "src/lib.rs:266:12: delete ! in WorkloadGovernor::assign_issue",
-    "package": "workload-governor",
+    "package": "Econ-build-workload-governor",
     "replacement": "",
     "span": {
       "end": {
@@ -402,7 +402,7 @@
     },
     "genre": "UnaryOperator",
     "name": "src/lib.rs:269:12: delete ! in WorkloadGovernor::assign_issue",
-    "package": "workload-governor",
+    "package": "Econ-build-workload-governor",
     "replacement": "",
     "span": {
       "end": {
@@ -434,7 +434,7 @@
     },
     "genre": "BinaryOperator",
     "name": "src/lib.rs:273:23: replace >= with < in WorkloadGovernor::assign_issue",
-    "package": "workload-governor",
+    "package": "Econ-build-workload-governor",
     "replacement": "<",
     "span": {
       "end": {
@@ -466,7 +466,7 @@
     },
     "genre": "BinaryOperator",
     "name": "src/lib.rs:283:26: replace == with != in WorkloadGovernor::assign_issue",
-    "package": "workload-governor",
+    "package": "Econ-build-workload-governor",
     "replacement": "!=",
     "span": {
       "end": {
@@ -498,7 +498,7 @@
     },
     "genre": "BinaryOperator",
     "name": "src/lib.rs:288:83: replace + with - in WorkloadGovernor::assign_issue",
-    "package": "workload-governor",
+    "package": "Econ-build-workload-governor",
     "replacement": "-",
     "span": {
       "end": {
@@ -530,7 +530,7 @@
     },
     "genre": "BinaryOperator",
     "name": "src/lib.rs:288:83: replace + with * in WorkloadGovernor::assign_issue",
-    "package": "workload-governor",
+    "package": "Econ-build-workload-governor",
     "replacement": "*",
     "span": {
       "end": {
@@ -562,7 +562,7 @@
     },
     "genre": "FnValue",
     "name": "src/lib.rs:322:9: replace WorkloadGovernor::complete_assignment with ()",
-    "package": "workload-governor",
+    "package": "Econ-build-workload-governor",
     "replacement": "()",
     "span": {
       "end": {
@@ -594,7 +594,7 @@
     },
     "genre": "UnaryOperator",
     "name": "src/lib.rs:324:12: delete ! in WorkloadGovernor::complete_assignment",
-    "package": "workload-governor",
+    "package": "Econ-build-workload-governor",
     "replacement": "",
     "span": {
       "end": {
@@ -626,7 +626,7 @@
     },
     "genre": "UnaryOperator",
     "name": "src/lib.rs:327:12: delete ! in WorkloadGovernor::complete_assignment",
-    "package": "workload-governor",
+    "package": "Econ-build-workload-governor",
     "replacement": "",
     "span": {
       "end": {
@@ -658,7 +658,7 @@
     },
     "genre": "BinaryOperator",
     "name": "src/lib.rs:333:22: replace == with != in WorkloadGovernor::complete_assignment",
-    "package": "workload-governor",
+    "package": "Econ-build-workload-governor",
     "replacement": "!=",
     "span": {
       "end": {
@@ -690,7 +690,7 @@
     },
     "genre": "FnValue",
     "name": "src/lib.rs:371:9: replace WorkloadGovernor::revoke_assignment with ()",
-    "package": "workload-governor",
+    "package": "Econ-build-workload-governor",
     "replacement": "()",
     "span": {
       "end": {
@@ -722,7 +722,7 @@
     },
     "genre": "UnaryOperator",
     "name": "src/lib.rs:373:12: delete ! in WorkloadGovernor::revoke_assignment",
-    "package": "workload-governor",
+    "package": "Econ-build-workload-governor",
     "replacement": "",
     "span": {
       "end": {
@@ -754,7 +754,7 @@
     },
     "genre": "UnaryOperator",
     "name": "src/lib.rs:376:12: delete ! in WorkloadGovernor::revoke_assignment",
-    "package": "workload-governor",
+    "package": "Econ-build-workload-governor",
     "replacement": "",
     "span": {
       "end": {
@@ -786,7 +786,7 @@
     },
     "genre": "BinaryOperator",
     "name": "src/lib.rs:382:22: replace == with != in WorkloadGovernor::revoke_assignment",
-    "package": "workload-governor",
+    "package": "Econ-build-workload-governor",
     "replacement": "!=",
     "span": {
       "end": {
@@ -818,7 +818,7 @@
     },
     "genre": "FnValue",
     "name": "src/lib.rs:425:9: replace WorkloadGovernor::extend_application_ttl with ()",
-    "package": "workload-governor",
+    "package": "Econ-build-workload-governor",
     "replacement": "()",
     "span": {
       "end": {
@@ -850,7 +850,7 @@
     },
     "genre": "UnaryOperator",
     "name": "src/lib.rs:425:12: delete ! in WorkloadGovernor::extend_application_ttl",
-    "package": "workload-governor",
+    "package": "Econ-build-workload-governor",
     "replacement": "",
     "span": {
       "end": {
@@ -882,7 +882,7 @@
     },
     "genre": "BinaryOperator",
     "name": "src/lib.rs:429:62: replace > with == in WorkloadGovernor::extend_application_ttl",
-    "package": "workload-governor",
+    "package": "Econ-build-workload-governor",
     "replacement": "==",
     "span": {
       "end": {
@@ -914,7 +914,7 @@
     },
     "genre": "BinaryOperator",
     "name": "src/lib.rs:429:62: replace > with < in WorkloadGovernor::extend_application_ttl",
-    "package": "workload-governor",
+    "package": "Econ-build-workload-governor",
     "replacement": "<",
     "span": {
       "end": {
@@ -946,7 +946,7 @@
     },
     "genre": "BinaryOperator",
     "name": "src/lib.rs:429:62: replace > with >= in WorkloadGovernor::extend_application_ttl",
-    "package": "workload-governor",
+    "package": "Econ-build-workload-governor",
     "replacement": ">=",
     "span": {
       "end": {
@@ -978,7 +978,7 @@
     },
     "genre": "FnValue",
     "name": "src/lib.rs:459:9: replace WorkloadGovernor::get_global_application_count -> u32 with 0",
-    "package": "workload-governor",
+    "package": "Econ-build-workload-governor",
     "replacement": "0",
     "span": {
       "end": {
@@ -1010,7 +1010,7 @@
     },
     "genre": "FnValue",
     "name": "src/lib.rs:459:9: replace WorkloadGovernor::get_global_application_count -> u32 with 1",
-    "package": "workload-governor",
+    "package": "Econ-build-workload-governor",
     "replacement": "1",
     "span": {
       "end": {
@@ -1042,7 +1042,7 @@
     },
     "genre": "FnValue",
     "name": "src/lib.rs:484:9: replace WorkloadGovernor::get_org_assignment_count -> u32 with 0",
-    "package": "workload-governor",
+    "package": "Econ-build-workload-governor",
     "replacement": "0",
     "span": {
       "end": {
@@ -1074,7 +1074,7 @@
     },
     "genre": "FnValue",
     "name": "src/lib.rs:484:9: replace WorkloadGovernor::get_org_assignment_count -> u32 with 1",
-    "package": "workload-governor",
+    "package": "Econ-build-workload-governor",
     "replacement": "1",
     "span": {
       "end": {
@@ -1106,7 +1106,7 @@
     },
     "genre": "FnValue",
     "name": "src/lib.rs:508:9: replace WorkloadGovernor::has_applied -> bool with true",
-    "package": "workload-governor",
+    "package": "Econ-build-workload-governor",
     "replacement": "true",
     "span": {
       "end": {
@@ -1138,7 +1138,7 @@
     },
     "genre": "FnValue",
     "name": "src/lib.rs:508:9: replace WorkloadGovernor::has_applied -> bool with false",
-    "package": "workload-governor",
+    "package": "Econ-build-workload-governor",
     "replacement": "false",
     "span": {
       "end": {
@@ -1170,7 +1170,7 @@
     },
     "genre": "FnValue",
     "name": "src/lib.rs:532:9: replace WorkloadGovernor::is_assigned -> bool with true",
-    "package": "workload-governor",
+    "package": "Econ-build-workload-governor",
     "replacement": "true",
     "span": {
       "end": {
@@ -1202,7 +1202,7 @@
     },
     "genre": "FnValue",
     "name": "src/lib.rs:532:9: replace WorkloadGovernor::is_assigned -> bool with false",
-    "package": "workload-governor",
+    "package": "Econ-build-workload-governor",
     "replacement": "false",
     "span": {
       "end": {
@@ -1234,7 +1234,7 @@
     },
     "genre": "FnValue",
     "name": "src/lib.rs:559:9: replace WorkloadGovernor::get_org_assignment_capacity -> u32 with 0",
-    "package": "workload-governor",
+    "package": "Econ-build-workload-governor",
     "replacement": "0",
     "span": {
       "end": {
@@ -1266,7 +1266,7 @@
     },
     "genre": "FnValue",
     "name": "src/lib.rs:559:9: replace WorkloadGovernor::get_org_assignment_capacity -> u32 with 1",
-    "package": "workload-governor",
+    "package": "Econ-build-workload-governor",
     "replacement": "1",
     "span": {
       "end": {
@@ -1298,7 +1298,7 @@
     },
     "genre": "FnValue",
     "name": "src/lib.rs:577:9: replace WorkloadGovernor::get_global_application_capacity -> u32 with 0",
-    "package": "workload-governor",
+    "package": "Econ-build-workload-governor",
     "replacement": "0",
     "span": {
       "end": {
@@ -1330,7 +1330,7 @@
     },
     "genre": "FnValue",
     "name": "src/lib.rs:577:9: replace WorkloadGovernor::get_global_application_capacity -> u32 with 1",
-    "package": "workload-governor",
+    "package": "Econ-build-workload-governor",
     "replacement": "1",
     "span": {
       "end": {
@@ -1362,7 +1362,7 @@
     },
     "genre": "FnValue",
     "name": "src/lib.rs:599:9: replace WorkloadGovernor::is_org_assignment_limit_reached -> bool with true",
-    "package": "workload-governor",
+    "package": "Econ-build-workload-governor",
     "replacement": "true",
     "span": {
       "end": {
@@ -1394,7 +1394,7 @@
     },
     "genre": "FnValue",
     "name": "src/lib.rs:599:9: replace WorkloadGovernor::is_org_assignment_limit_reached -> bool with false",
-    "package": "workload-governor",
+    "package": "Econ-build-workload-governor",
     "replacement": "false",
     "span": {
       "end": {
@@ -1426,7 +1426,7 @@
     },
     "genre": "BinaryOperator",
     "name": "src/lib.rs:600:15: replace >= with < in WorkloadGovernor::is_org_assignment_limit_reached",
-    "package": "workload-governor",
+    "package": "Econ-build-workload-governor",
     "replacement": "<",
     "span": {
       "end": {
@@ -1458,7 +1458,7 @@
     },
     "genre": "FnValue",
     "name": "src/lib.rs:616:9: replace WorkloadGovernor::global_app_limit_reached -> bool with true",
-    "package": "workload-governor",
+    "package": "Econ-build-workload-governor",
     "replacement": "true",
     "span": {
       "end": {
@@ -1490,7 +1490,7 @@
     },
     "genre": "FnValue",
     "name": "src/lib.rs:616:9: replace WorkloadGovernor::global_app_limit_reached -> bool with false",
-    "package": "workload-governor",
+    "package": "Econ-build-workload-governor",
     "replacement": "false",
     "span": {
       "end": {
@@ -1522,7 +1522,7 @@
     },
     "genre": "BinaryOperator",
     "name": "src/lib.rs:617:15: replace >= with < in WorkloadGovernor::global_app_limit_reached",
-    "package": "workload-governor",
+    "package": "Econ-build-workload-governor",
     "replacement": "<",
     "span": {
       "end": {
@@ -1554,7 +1554,7 @@
     },
     "genre": "FnValue",
     "name": "src/storage.rs:47:5: replace bump_instance with ()",
-    "package": "workload-governor",
+    "package": "Econ-build-workload-governor",
     "replacement": "()",
     "span": {
       "end": {
@@ -1586,7 +1586,7 @@
     },
     "genre": "BinaryOperator",
     "name": "src/storage.rs:49:42: replace / with % in bump_instance",
-    "package": "workload-governor",
+    "package": "Econ-build-workload-governor",
     "replacement": "%",
     "span": {
       "end": {
@@ -1618,7 +1618,7 @@
     },
     "genre": "BinaryOperator",
     "name": "src/storage.rs:49:42: replace / with * in bump_instance",
-    "package": "workload-governor",
+    "package": "Econ-build-workload-governor",
     "replacement": "*",
     "span": {
       "end": {
@@ -1650,7 +1650,7 @@
     },
     "genre": "FnValue",
     "name": "src/storage.rs:58:5: replace require_initialized with ()",
-    "package": "workload-governor",
+    "package": "Econ-build-workload-governor",
     "replacement": "()",
     "span": {
       "end": {
@@ -1682,7 +1682,7 @@
     },
     "genre": "FnValue",
     "name": "src/storage.rs:71:5: replace global_app_count_key -> (Symbol, Address) with (Default::default(), Default::default())",
-    "package": "workload-governor",
+    "package": "Econ-build-workload-governor",
     "replacement": "(Default::default(), Default::default())",
     "span": {
       "end": {
@@ -1714,7 +1714,7 @@
     },
     "genre": "FnValue",
     "name": "src/storage.rs:76:5: replace get_global_app_count -> u32 with 0",
-    "package": "workload-governor",
+    "package": "Econ-build-workload-governor",
     "replacement": "0",
     "span": {
       "end": {
@@ -1746,7 +1746,7 @@
     },
     "genre": "FnValue",
     "name": "src/storage.rs:76:5: replace get_global_app_count -> u32 with 1",
-    "package": "workload-governor",
+    "package": "Econ-build-workload-governor",
     "replacement": "1",
     "span": {
       "end": {
@@ -1778,7 +1778,7 @@
     },
     "genre": "FnValue",
     "name": "src/storage.rs:82:5: replace set_global_app_count with ()",
-    "package": "workload-governor",
+    "package": "Econ-build-workload-governor",
     "replacement": "()",
     "span": {
       "end": {
@@ -1810,7 +1810,7 @@
     },
     "genre": "FnValue",
     "name": "src/storage.rs:88:5: replace remove_global_app_count with ()",
-    "package": "workload-governor",
+    "package": "Econ-build-workload-governor",
     "replacement": "()",
     "span": {
       "end": {
@@ -1842,7 +1842,7 @@
     },
     "genre": "FnValue",
     "name": "src/storage.rs:94:5: replace extend_global_app_count_ttl with ()",
-    "package": "workload-governor",
+    "package": "Econ-build-workload-governor",
     "replacement": "()",
     "span": {
       "end": {
@@ -1874,7 +1874,7 @@
     },
     "genre": "FnValue",
     "name": "src/storage.rs:112:5: replace app_entry_key -> (Symbol, Address, Symbol, u32) with (Default::default(), Default::default(), Default::default(), 0)",
-    "package": "workload-governor",
+    "package": "Econ-build-workload-governor",
     "replacement": "(Default::default(), Default::default(), Default::default(), 0)",
     "span": {
       "end": {
@@ -1906,7 +1906,7 @@
     },
     "genre": "FnValue",
     "name": "src/storage.rs:112:5: replace app_entry_key -> (Symbol, Address, Symbol, u32) with (Default::default(), Default::default(), Default::default(), 1)",
-    "package": "workload-governor",
+    "package": "Econ-build-workload-governor",
     "replacement": "(Default::default(), Default::default(), Default::default(), 1)",
     "span": {
       "end": {
@@ -1938,7 +1938,7 @@
     },
     "genre": "FnValue",
     "name": "src/storage.rs:127:5: replace has_app_entry -> bool with true",
-    "package": "workload-governor",
+    "package": "Econ-build-workload-governor",
     "replacement": "true",
     "span": {
       "end": {
@@ -1970,7 +1970,7 @@
     },
     "genre": "FnValue",
     "name": "src/storage.rs:127:5: replace has_app_entry -> bool with false",
-    "package": "workload-governor",
+    "package": "Econ-build-workload-governor",
     "replacement": "false",
     "span": {
       "end": {
@@ -2002,7 +2002,7 @@
     },
     "genre": "FnValue",
     "name": "src/storage.rs:141:5: replace set_app_entry with ()",
-    "package": "workload-governor",
+    "package": "Econ-build-workload-governor",
     "replacement": "()",
     "span": {
       "end": {
@@ -2034,7 +2034,7 @@
     },
     "genre": "FnValue",
     "name": "src/storage.rs:152:5: replace remove_app_entry with ()",
-    "package": "workload-governor",
+    "package": "Econ-build-workload-governor",
     "replacement": "()",
     "span": {
       "end": {
@@ -2066,7 +2066,7 @@
     },
     "genre": "FnValue",
     "name": "src/storage.rs:163:5: replace extend_app_entry_ttl with ()",
-    "package": "workload-governor",
+    "package": "Econ-build-workload-governor",
     "replacement": "()",
     "span": {
       "end": {
@@ -2098,7 +2098,7 @@
     },
     "genre": "FnValue",
     "name": "src/storage.rs:177:5: replace admin_key -> Symbol with Default::default()",
-    "package": "workload-governor",
+    "package": "Econ-build-workload-governor",
     "replacement": "Default::default()",
     "span": {
       "end": {
@@ -2130,7 +2130,7 @@
     },
     "genre": "FnValue",
     "name": "src/storage.rs:182:5: replace get_admin -> Option<Address> with None",
-    "package": "workload-governor",
+    "package": "Econ-build-workload-governor",
     "replacement": "None",
     "span": {
       "end": {
@@ -2162,7 +2162,7 @@
     },
     "genre": "FnValue",
     "name": "src/storage.rs:182:5: replace get_admin -> Option<Address> with Some(Default::default())",
-    "package": "workload-governor",
+    "package": "Econ-build-workload-governor",
     "replacement": "Some(Default::default())",
     "span": {
       "end": {
@@ -2194,7 +2194,7 @@
     },
     "genre": "FnValue",
     "name": "src/storage.rs:187:5: replace set_admin with ()",
-    "package": "workload-governor",
+    "package": "Econ-build-workload-governor",
     "replacement": "()",
     "span": {
       "end": {
@@ -2226,7 +2226,7 @@
     },
     "genre": "FnValue",
     "name": "src/storage.rs:198:5: replace maintainer_key -> (Symbol, Address, Symbol) with (Default::default(), Default::default(), Default::default())",
-    "package": "workload-governor",
+    "package": "Econ-build-workload-governor",
     "replacement": "(Default::default(), Default::default(), Default::default())",
     "span": {
       "end": {
@@ -2258,7 +2258,7 @@
     },
     "genre": "FnValue",
     "name": "src/storage.rs:203:5: replace is_maintainer -> bool with true",
-    "package": "workload-governor",
+    "package": "Econ-build-workload-governor",
     "replacement": "true",
     "span": {
       "end": {
@@ -2290,7 +2290,7 @@
     },
     "genre": "FnValue",
     "name": "src/storage.rs:203:5: replace is_maintainer -> bool with false",
-    "package": "workload-governor",
+    "package": "Econ-build-workload-governor",
     "replacement": "false",
     "span": {
       "end": {
@@ -2322,7 +2322,7 @@
     },
     "genre": "FnValue",
     "name": "src/storage.rs:212:5: replace set_maintainer with ()",
-    "package": "workload-governor",
+    "package": "Econ-build-workload-governor",
     "replacement": "()",
     "span": {
       "end": {
@@ -2354,7 +2354,7 @@
     },
     "genre": "FnValue",
     "name": "src/storage.rs:224:5: replace org_assignment_count_key -> (Symbol, Address, Symbol) with (Default::default(), Default::default(), Default::default())",
-    "package": "workload-governor",
+    "package": "Econ-build-workload-governor",
     "replacement": "(Default::default(), Default::default(), Default::default())",
     "span": {
       "end": {
@@ -2386,7 +2386,7 @@
     },
     "genre": "FnValue",
     "name": "src/storage.rs:233:5: replace get_org_assignment_count -> u32 with 0",
-    "package": "workload-governor",
+    "package": "Econ-build-workload-governor",
     "replacement": "0",
     "span": {
       "end": {
@@ -2418,7 +2418,7 @@
     },
     "genre": "FnValue",
     "name": "src/storage.rs:233:5: replace get_org_assignment_count -> u32 with 1",
-    "package": "workload-governor",
+    "package": "Econ-build-workload-governor",
     "replacement": "1",
     "span": {
       "end": {
@@ -2450,7 +2450,7 @@
     },
     "genre": "FnValue",
     "name": "src/storage.rs:244:5: replace set_org_assignment_count with ()",
-    "package": "workload-governor",
+    "package": "Econ-build-workload-governor",
     "replacement": "()",
     "span": {
       "end": {
@@ -2482,7 +2482,7 @@
     },
     "genre": "FnValue",
     "name": "src/storage.rs:254:5: replace remove_org_assignment_count with ()",
-    "package": "workload-governor",
+    "package": "Econ-build-workload-governor",
     "replacement": "()",
     "span": {
       "end": {
@@ -2514,7 +2514,7 @@
     },
     "genre": "FnValue",
     "name": "src/storage.rs:270:5: replace assignment_entry_key -> (Symbol, Symbol, u32, Address) with (Default::default(), Default::default(), 0, Default::default())",
-    "package": "workload-governor",
+    "package": "Econ-build-workload-governor",
     "replacement": "(Default::default(), Default::default(), 0, Default::default())",
     "span": {
       "end": {
@@ -2546,7 +2546,7 @@
     },
     "genre": "FnValue",
     "name": "src/storage.rs:270:5: replace assignment_entry_key -> (Symbol, Symbol, u32, Address) with (Default::default(), Default::default(), 1, Default::default())",
-    "package": "workload-governor",
+    "package": "Econ-build-workload-governor",
     "replacement": "(Default::default(), Default::default(), 1, Default::default())",
     "span": {
       "end": {
@@ -2578,7 +2578,7 @@
     },
     "genre": "FnValue",
     "name": "src/storage.rs:285:5: replace has_assignment -> bool with true",
-    "package": "workload-governor",
+    "package": "Econ-build-workload-governor",
     "replacement": "true",
     "span": {
       "end": {
@@ -2610,7 +2610,7 @@
     },
     "genre": "FnValue",
     "name": "src/storage.rs:285:5: replace has_assignment -> bool with false",
-    "package": "workload-governor",
+    "package": "Econ-build-workload-governor",
     "replacement": "false",
     "span": {
       "end": {
@@ -2642,7 +2642,7 @@
     },
     "genre": "FnValue",
     "name": "src/storage.rs:299:5: replace set_assignment with ()",
-    "package": "workload-governor",
+    "package": "Econ-build-workload-governor",
     "replacement": "()",
     "span": {
       "end": {
@@ -2674,7 +2674,7 @@
     },
     "genre": "FnValue",
     "name": "src/storage.rs:310:5: replace remove_assignment with ()",
-    "package": "workload-governor",
+    "package": "Econ-build-workload-governor",
     "replacement": "()",
     "span": {
       "end": {

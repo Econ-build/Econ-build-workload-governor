@@ -2,14 +2,14 @@
 apiVersion: autoscaling/v2
 kind: HorizontalPodAutoscaler
 metadata:
-  name: {{ include "workload-governor.fullname" . }}
+  name: {{ include "Econ-build-workload-governor.fullname" . }}
   labels:
-    {{- include "workload-governor.labels" . | nindent 4 }}
+    {{- include "Econ-build-workload-governor.labels" . | nindent 4 }}
 spec:
   scaleTargetRef:
     apiVersion: apps/v1
     kind: Deployment
-    name: {{ include "workload-governor.fullname" . }}
+    name: {{ include "Econ-build-workload-governor.fullname" . }}
   minReplicas: {{ .Values.autoscaling.minReplicas }}
   maxReplicas: {{ .Values.autoscaling.maxReplicas }}
   metrics:

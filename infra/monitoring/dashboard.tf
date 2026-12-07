@@ -72,7 +72,7 @@ locals {
 # ── CloudWatch Dashboard ───────────────────────────────────────────────────────
 
 resource "aws_cloudwatch_dashboard" "workload_governor" {
-  dashboard_name = "workload-governor"
+  dashboard_name = "Econ-build-workload-governor"
 
   dashboard_body = jsonencode({
     widgets = [

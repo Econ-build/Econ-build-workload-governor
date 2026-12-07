@@ -1,5 +1,5 @@
 {
-  "name": "workload-governor",
+  "name": "Econ-build-workload-governor",
   "version": "1.0.0",
   "description": "WorkloadGovernor sync service and API for the Stellar/Soroban contributor platform",
   "main": "dist/index.js",

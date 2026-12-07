@@ -202,7 +202,7 @@ Documenting this interactive exploration UI in the main developer documentation 
 ### 🛠️ Proposed Solution & Technical Specification
 1. In `docs/api-reference.md` and `README.md`:
    - Add 'Interactive API Explorer' callout at the top of the API Reference:
-     'An interactive Swagger UI explorer is hosted locally at `http://localhost:3000/docs` and in staging at `https://staging-api.workload-governor.com/docs`.'
+     'An interactive Swagger UI explorer is hosted locally at `http://localhost:3000/docs` and in staging at `https://staging-api.Econ-build-workload-governor.com/docs`.'
    - Document how to test authenticated endpoints in Swagger using the 'Authorize' button.
 
 ### 📁 Affected Files & Modules

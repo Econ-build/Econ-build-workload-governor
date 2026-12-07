@@ -3,7 +3,7 @@
 **Date:** August 31, 2026  
 **Developer:** CodedSceptre  
 **Email:** gospelsceptreofficial@gmail.com  
-**Repository:** https://github.com/CodedSceptre/workload-governor
+**Repository:** https://github.com/Econ-build/Econ-build-workload-governor
 
 ---
 
@@ -277,10 +277,10 @@ docs: Add PR summary for 4 backend features
 ### Remote Status
 - All branches successfully pushed to `origin`
 - Ready for PR creation at:
-  - https://github.com/CodedSceptre/workload-governor/pull/new/feature/prometheus-metrics
-  - https://github.com/CodedSceptre/workload-governor/pull/new/feature/scheduler-error-handling
-  - https://github.com/CodedSceptre/workload-governor/pull/new/feature/request-id-middleware
-  - https://github.com/CodedSceptre/workload-governor/pull/new/feature/event-backfill-cli
+  - https://github.com/Econ-build/Econ-build-workload-governor/pull/new/feature/prometheus-metrics
+  - https://github.com/Econ-build/Econ-build-workload-governor/pull/new/feature/scheduler-error-handling
+  - https://github.com/Econ-build/Econ-build-workload-governor/pull/new/feature/request-id-middleware
+  - https://github.com/Econ-build/Econ-build-workload-governor/pull/new/feature/event-backfill-cli
 
 ---
 
@@ -379,7 +379,7 @@ backend/
 ## Next Steps for Team
 
 1. **Review Pull Requests**
-   - Go to https://github.com/CodedSceptre/workload-governor
+   - Go to https://github.com/Econ-build/Econ-build-workload-governor
    - Create 4 PRs from the feature branches using the web UI
    - Use the PR descriptions provided in `PR_SUMMARY.md`
 
