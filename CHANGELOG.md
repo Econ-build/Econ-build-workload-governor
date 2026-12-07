@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased
+
+- Scaffold transferred into `Econ-build` with full git history; workflows and inherited automation intentionally excluded.
+- Repository references updated to `Econ-build-workload-governor` across documentation and code.
+
 All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
